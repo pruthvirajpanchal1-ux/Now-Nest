@@ -123,6 +123,40 @@
       </div>
     </section>
 
+<section class="tasks-section section" id="tasks">
+  <div class="section-heading">
+    <p class="eyebrow">YOUR DAILY SPACE</p>
+    <h2>Make today <span>count.</span></h2>
+    <p>Write down what matters. Take it one step at a time.</p>
+  </div>
+
+  <div class="task-box">
+    <div class="task-input-row">
+      <input
+        type="text"
+        id="taskInput"
+        placeholder="What do you need to do?"
+        maxlength="100"
+      >
+
+      <button id="addTaskButton" type="button">
+        Add task +
+      </button>
+    </div>
+
+    <div class="task-summary">
+      <span id="taskCount">0 tasks</span>
+      <span id="completedCount">0 completed</span>
+    </div>
+
+    <ul id="taskList" class="task-list"></ul>
+
+    <p id="emptyMessage" class="empty-message">
+      Your day is waiting. Add your first task!
+    </p>
+  </div>
+</section>
+
     <section class="about section" id="about">
       <p class="eyebrow">OUR PURPOSE</p>
       <h2>A little less stress.<br><span>A little more control.</span></h2>

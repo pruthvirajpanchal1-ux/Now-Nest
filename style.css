@@ -422,3 +422,122 @@ a {
     padding: 22px;
   }
 }
+
+/* =================================
+   NOW NEST — DAILY ORGANISER
+================================= */
+
+.tasks-section {
+  background: var(--background);
+}
+
+.task-box {
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 28px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.task-input-row {
+  display: flex;
+  gap: 10px;
+}
+
+.task-input-row input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  color: var(--text);
+  background: var(--surface-light);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  outline: none;
+}
+
+.task-input-row input:focus {
+  border-color: var(--accent);
+}
+
+.task-input-row button {
+  padding: 12px 18px;
+  background: var(--accent);
+  color: var(--background);
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.task-summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 22px 0 12px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.task-list {
+  list-style: none;
+}
+
+.task-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+  border-top: 1px solid var(--border);
+  overflow-wrap: anywhere;
+}
+
+.task-list li.completed .task-name {
+  text-decoration: line-through;
+  color: var(--muted);
+}
+
+.task-check {
+  accent-color: var(--accent);
+  width: 17px;
+  height: 17px;
+  cursor: pointer;
+}
+
+.task-name {
+  flex: 1;
+}
+
+.delete-task {
+  padding: 7px 10px;
+  background: var(--surface-light);
+  color: var(--muted);
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.delete-task:hover {
+  color: #ff8c8c;
+}
+
+.empty-message {
+  padding: 20px 0;
+  color: var(--muted);
+  text-align: center;
+  font-size: 14px;
+}
+
+@media (max-width: 520px) {
+  .task-box {
+    padding: 18px;
+  }
+
+  .task-input-row {
+    flex-direction: column;
+  }
+
+  .task-input-row button {
+    width: 100%;
+  }
+}
